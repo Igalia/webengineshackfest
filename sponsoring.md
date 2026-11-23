@@ -7,7 +7,7 @@ title: Sponsoring Packages
 
 ### Levels
 
-#### Platinum Sponsor: TBD EUR
+#### Platinum Sponsor: 20,000 EUR
 
 * Benefits:
   * **Company roll-up banner (200x80 cm)** displayed at the hackfest venue during the event.
@@ -19,7 +19,7 @@ title: Sponsoring Packages
     <https://www.youtube.com/channel/UCPQ8NaRSfsGei1j1meO4pNg>
   * **Company will be listed as sponsor** in all the hackfest communications: announcement, piece of news, posts, etc.
 
-#### Gold Sponsor: TBD EUR
+#### Gold Sponsor: 10,000 EUR
 
 * Benefits:
   * **Big size company logo** in the hackfest website and wiki:  
@@ -29,7 +29,7 @@ title: Sponsoring Packages
     <https://www.youtube.com/channel/UCPQ8NaRSfsGei1j1meO4pNg>
   * **Company will be listed as sponsor** in all the hackfest communications: announcement, piece of news, posts, etc.
 
-#### Silver Sponsor: TBD EUR
+#### Silver Sponsor: 5,000 EUR
 
 * Benefits:
   * **Medium size company logo** in the hackfest website and wiki:  
@@ -39,7 +39,7 @@ title: Sponsoring Packages
     <https://www.youtube.com/channel/UCPQ8NaRSfsGei1j1meO4pNg>
   * **Company will be listed as sponsor** in all the hackfest communications: announcement, piece of news, posts, etc.
 
-#### Bronze Sponsor: TBD EUR
+#### Bronze Sponsor: 2,500 EUR
 
 * Benefits:
   * **Small size company logo** in the hackfest website and wiki:  
