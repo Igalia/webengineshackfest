@@ -10,13 +10,13 @@ layout: default
 
 **The *{{ site.year }} {{ site.title }}* will take place in A Coruña, Galicia, Spain from Monday, June 7th to Wednesday, June 9th.**
 
-**Registration form will open in the coming weeks.**
-
 <!--
 
-**There is no fee to participate either remotely or onsite. But if you are planning to participate onsite, please [fill out the registration form]({{ site.registrationForm }}).**
+**Registration form will open in the coming weeks.**
 
 -->
+
+**There is no fee to participate either remotely or onsite. But if you are planning to participate onsite, please [fill out the registration form]({{ site.registrationForm }}).**
 
 {% for hackfest in collections.hackfest %}
 
